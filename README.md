@@ -10,6 +10,7 @@ This repository features side-by-side exploratory analyses comparing spreadsheet
 The core objective was to determine if demographic, behavioral, or treatment factors hold statistically significant predictive power over mental health outcomes.
 
 ## 📁 Repository Structure
+<pre> 
 The project is organized into the following directory structure to compare both analytical tools efficiently:
 ├── 📂 data/
 │   └── mental_health_diagnosis_treatment_dataset.csv      # The original dataset used by both tools
@@ -22,7 +23,7 @@ The project is organized into the following directory structure to compare both 
 │   ├── report_excel analysis_project_1.pdf                # Final PDF report covering the Excel workflow and findings
 │   └── report_python analysis_project_1.pdf               # Final PDF report covering the Python workflow and findings
 └── 📄 README.md                                           # Project documentation and summary (this file)
-
+</pre>
 
 ## 🛠️ Technologies Used
 * Microsoft Excel: Solver Add-in, Data Analysis Toolpak
